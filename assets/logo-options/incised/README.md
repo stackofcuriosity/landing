@@ -12,6 +12,9 @@ These are original filled vector outlines, with no external resources.
 
 - `logo.svg`: standalone horizontal lockup, transparent background.
 - `mark.svg`: standalone mark, transparent background.
+- `mark-512.png`: 512 × 512 profile image, green mark on the light brand
+  background, centred with padding for a circular crop; `mark-512.svg` is
+  its fixed-colour source.
 - `preview.svg`: presentation of the refined lockup on the brand background.
 - `comparison.svg`: enlarged previous/refined forms and wordmarks.
 - `*-light.png` and `*-dark.png`: browser-rendered previews of the SVG sources.
