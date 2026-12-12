@@ -1,0 +1,20 @@
+# Curiosity Stack mark studies
+
+Five alternatives to the original mark, retaining its green (`#24664e`), stepped
+construction, dot and Georgia wordmark. These are studies; the live website
+and the prepared organisation avatar continue to use the original mark until
+an option is selected.
+
+| Option | Change |
+| --- | --- |
+| 01 Fine | Uniform 1.5-unit strokes; the closest refinement of the original. |
+| 02 Tapered | Finer horizontal strokes, slightly heavier uprights and lightly cut terminals. |
+| 03 Bevelled | Small chamfers at otherwise square corners. |
+| 04 Soft joins | Very small corner radii with straight terminals. |
+| 05 Inclined | A subtle forward lean, retaining the stepped rhythm. |
+
+`comparison.svg` includes the current mark and all five alternatives. It adapts
+to the system light/dark appearance; the PNG exports provide fixed previews.
+Individual SVGs are self-contained and have the same viewBox as the existing
+logo. Their paths can also be reused for favicon/avatar variants after selection.
+No font files or third-party assets are included.

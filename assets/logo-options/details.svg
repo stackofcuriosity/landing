@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="440" viewBox="0 0 1440 440" role="img" aria-labelledby="title description">
+  <title id="title">Curiosity Stack — mark details</title>
+  <desc id="description">Enlarged comparison of the current mark and five restrained refinements.</desc>
+  <style>
+    .paper { fill: #f5f6f1; }
+    .mark { color: #24664e; }
+    .wordmark, .heading { fill: #22312a; }
+    .label, .note { fill: #53645b; }
+    .rule { stroke: #cbd5cc; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #141d19; }
+      .mark { color: #a8d1b6; }
+      .wordmark, .heading { fill: #e8eee8; }
+      .label, .note { fill: #adbbb1; }
+      .rule { stroke: #3c5043; }
+    }
+  </style>
+  <rect class="paper" width="1440" height="440"/>
+  <text class="heading" x="64" y="65" font-family="Georgia, serif" font-size="28">Mark details</text>
+  <text class="note" x="64" y="101" font-family="Arial, sans-serif" font-size="16">Current, then options 01–05. The green stays the same.</text>
+<g transform="translate(68 156) scale(3.2)" class="mark"><path d="M8 25V8h17M16 33V16h17M24 41V24h17" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="39" cy="8" r="3" fill="currentColor"/></g>
+ <text class="label" x="146" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">Current</text>
+<g transform="translate(300 156) scale(3.2)" class="mark"><path d="M8 25V8h17M16 33V16h17M24 41V24h17" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="39" cy="8" r="2.2" fill="currentColor"/></g>
+ <text class="label" x="378" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">01 / Fine</text>
+<g transform="translate(532 156) scale(3.2)" class="mark"><path d="M8 25V8H25L24.6 9.15H9.65V24.65ZM16 33V16H33L32.6 17.15H17.65V32.65ZM24 41V24H41L40.6 25.15H25.65V40.65Z" fill="currentColor"/><circle cx="39" cy="8" r="2.2" fill="currentColor"/></g>
+ <text class="label" x="610" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">02 / Tapered</text>
+<g transform="translate(764 156) scale(3.2)" class="mark"><path d="M8 25V9.7L9.7 8H25M16 33V17.7L17.7 16H33M24 41V25.7L25.7 24H41" fill="none" stroke="currentColor" stroke-width="1.55"/><circle cx="39" cy="8" r="2.2" fill="currentColor"/></g>
+ <text class="label" x="842" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">03 / Bevelled</text>
+<g transform="translate(996 156) scale(3.2)" class="mark"><path d="M8 25V9.3Q8 8 9.3 8H25M16 33V17.3Q16 16 17.3 16H33M24 41V25.3Q24 24 25.3 24H41" fill="none" stroke="currentColor" stroke-width="1.55"/><circle cx="39" cy="8" r="2.2" fill="currentColor"/></g>
+ <text class="label" x="1074" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">04 / Soft joins</text>
+<g transform="translate(1228 156) scale(3.2)" class="mark"><path d="M7.5 25L9.3 8H26M15.5 33L17.3 16H34M23.5 41L25.3 24H42" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="39" cy="8" r="2.2" fill="currentColor"/></g>
+ <text class="label" x="1306" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">05 / Inclined</text>
+</svg>

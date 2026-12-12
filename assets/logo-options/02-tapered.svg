@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" role="img" aria-labelledby="title description">
+  <title id="title">Curiosity Stack — Tapered</title>
+  <desc id="description">Slightly heavier uprights and finer horizontal strokes, echoing serif contrast. The original green and serif wordmark are retained.</desc>
+  <style>
+    .paper { fill: #f5f6f1; }
+    .mark { color: #24664e; }
+    .wordmark, .heading { fill: #22312a; }
+    .label, .note { fill: #53645b; }
+    .rule { stroke: #cbd5cc; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #141d19; }
+      .mark { color: #a8d1b6; }
+      .wordmark, .heading { fill: #e8eee8; }
+      .label, .note { fill: #adbbb1; }
+      .rule { stroke: #3c5043; }
+    }
+  </style>
+  <g class="mark" transform="translate(6 16)"><path d="M8 25V8H25L24.6 9.15H9.65V24.65ZM16 33V16H33L32.6 17.15H17.65V32.65ZM24 41V24H41L40.6 25.15H25.65V40.65Z" fill="currentColor"/><circle cx="39" cy="8" r="2.2" fill="currentColor"/></g>
+  <text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text>
+</svg>
