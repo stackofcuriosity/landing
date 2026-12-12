@@ -6,7 +6,8 @@ sculpted contours. These initial studies are retained for comparison.
 
 These redraw the construction of the marks with filled outlines, stroke
 contrast, curved shoulders and shaped terminals. The original green and Georgia
-wordmark are retained. The current production identity is unchanged.
+wordmark are retained. The refined Incised version in `../incised/` is now
+the production identity; these initial comparison sheets are historical.
 
 - **01 Serif corners:** classical bracketed feet and hairline horizontal strokes.
 - **02 Incised:** cut terminals with a curved inner shoulder; a diamond point.

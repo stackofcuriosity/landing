@@ -20,5 +20,6 @@ These are original filled vector outlines, with no external resources.
 - `*-light.png` and `*-dark.png`: browser-rendered previews of the SVG sources.
 
 The SVGs follow the system light/dark preference. PNGs are artwork exports,
-not a new website build dependency. Existing production identity assets remain
-separate while the mark is being refined.
+not a new website build dependency. This selected design is published in
+the site header, error page, favicon, logo, social preview and avatar assets.
+The earlier studies remain available as historical comparisons.

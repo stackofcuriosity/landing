@@ -35,6 +35,7 @@ svg { flex: none; }
 .skip-link { position: absolute; top: -6rem; left: 1.5rem; z-index: 1; padding: 0.5rem 1rem; background: var(--focus-fill); }
 .skip-link:focus { top: 1rem; }
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 2rem; }
+.site-title { margin: 0; font-size: inherit; line-height: 1; }
 .wordmark { display: inline-flex; align-items: center; gap: 0.8rem; color: var(--ink); text-decoration: none; padding-block: 0.25rem; }
 .wordmark span { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.5rem; letter-spacing: -0.035em; }
 .mark { color: var(--accent); }
@@ -43,7 +44,6 @@ nav a { color: var(--muted); padding-block: 0.5rem; font-size: 0.9375rem; text-d
 nav a:hover { color: var(--ink); text-decoration: underline; }
 .introduction { padding-block: clamp(2.75rem, 8vw, 6rem) clamp(3.5rem, 7vw, 5.5rem); }
 h1, h2, h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; }
-h1 { margin: 0 0 1.75rem; max-width: 24ch; font-size: clamp(2.2rem, 4.8vw, 3.25rem); line-height: 1.12; letter-spacing: -0.045em; }
 .intro-lead, .intro-note { max-width: 44rem; }
 .intro-lead { font-size: 1.1875rem; line-height: 1.65; }
 .intro-note { margin-bottom: 0; color: var(--muted); }
@@ -79,8 +79,6 @@ address { font-style: normal; }
 @media (max-width: 42rem) {
   .site-header { flex-wrap: wrap; padding-top: 1.5rem; }
   nav { gap: 1.5rem; }
-  .desktop-break { display: none; }
-  h1 { max-width: 16ch; }
   .section-row { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 2rem 2.5rem; }
   .project { padding-left: 1rem; margin-top: 2rem; }
   .site-footer { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: 2rem; }

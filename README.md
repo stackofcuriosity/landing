@@ -6,7 +6,9 @@ The corporate website of **Curiosity Stack Ltd**, published at
 This is an entirely static site: the checked-in HTML, CSS and assets are the
 published files. There is no build step, package manager, runtime JavaScript,
 analytics, contact form or cookie storage. Fonts come from the visitor's system.
-The geometric mark and wordmark are original assets for this site.
+The Incised mark and serif wordmark are original assets for this site. The
+selected design uses sculpted corner forms and a circular dot; its editable
+sources are in `assets/logo.svg` and `assets/avatar.svg`.
 
 ## Preview and check
 

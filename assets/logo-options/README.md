@@ -11,9 +11,10 @@ and detail sheets are in `typographic/`. The first line-weight studies below
 are retained for reference.
 
 Five alternatives to the original mark, retaining its green (`#24664e`), stepped
-construction, dot and Georgia wordmark. These are studies; the live website
-and the prepared organisation avatar continue to use the original mark until
-an option is selected.
+construction, dot and Georgia wordmark. These are historical studies. The
+live website and prepared organisation avatar now use the refined Incised
+mark from `incised/`. “Current” on older comparison sheets refers to the
+original mark at the time those sheets were drawn.
 
 | Option | Change |
 | --- | --- |

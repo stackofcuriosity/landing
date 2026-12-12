@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-6 -6 60 60" role="img" aria-labelledby="title">
-  <title id="title">Curiosity Stack mark</title>
-  <rect x="-6" y="-6" width="60" height="60" fill="#f5f6f1"/>
-  <g fill="none" stroke="#24664e" stroke-width="2.5">
-    <path d="M8 25V8h17M16 33V16h17M24 41V24h17"/>
-    <circle cx="39" cy="8" r="3" fill="#24664e" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-6.225 -7.6 64 64" role="img" aria-labelledby="title description">
+  <title id="title">Curiosity Stack — refined Incised mark</title>
+  <desc id="description">Green Incised mark with a circular dot, centred on the light brand background with padding for a profile image.</desc>
+  <rect x="-6.225" y="-7.6" width="64" height="64" fill="#f5f6f1" />
+  <g fill="#24664e" color="#24664e">
+    <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="currentColor" />
+    <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="currentColor" />
+    <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="currentColor" />
+    <circle cx="39" cy="6" r="2.3" fill="currentColor" />
   </g>
 </svg>
