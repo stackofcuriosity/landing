@@ -1,6 +1,11 @@
 # Curiosity Stack mark studies
 
-The latest [typographic studies](typographic/README.md) redraw the shapes with
+The selected Incised direction has an [editorial refinement](incised/README.md)
+with a circular dot and sculpted contours. Its [preview](incised/preview-light.png)
+and [before/after comparison](incised/comparison-light.png) are available in
+light and dark appearances.
+
+The earlier [typographic studies](typographic/README.md) redraw the shapes with
 serif construction, curved shoulders and shaped terminals. Their comparison
 and detail sheets are in `typographic/`. The first line-weight studies below
 are retained for reference.

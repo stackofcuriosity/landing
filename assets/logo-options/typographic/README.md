@@ -1,5 +1,9 @@
 # Typographic forms
 
+The selected Incised direction is developed further in the
+[editorial refinement](../incised/README.md), with a circular dot and more
+sculpted contours. These initial studies are retained for comparison.
+
 These redraw the construction of the marks with filled outlines, stroke
 contrast, curved shoulders and shaped terminals. The original green and Georgia
 wordmark are retained. The current production identity is unchanged.
