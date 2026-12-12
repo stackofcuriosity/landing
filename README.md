@@ -105,6 +105,25 @@ If the contact address changes, update its visible text, `mailto` link and
 JSON-LD email together only after confirming the new address works. Review the
 static copyright year when maintaining the site.
 
+## Validation
+
+The source checks cover corporate metadata consistency, local links, sitemap,
+CNAME, static-only semantics, SVG/PNG files and the custom error page. CNAME
+validation accepts GitHub's generated file with or without a final newline.
+
+Additional browser testing on 12 December 2026 used Chromium and axe-core
+4.14.1: light/dark appearances at 320, 390, 768 and 1440 pixels, plus the error
+page in both appearances, reported no automated WCAG 2.2 AA-oriented violations.
+Keyboard skip-link navigation, 200% text sizing, project-path preview and
+JavaScript-disabled content were checked. No application cookies, browser
+storage writes, external asset requests or runtime console errors were observed.
+Automated checks do not constitute a complete accessibility certification;
+manual review and other browser/screen-reader testing remain useful.
+
+Publishing settings changes can create commits automatically through GitHub.
+Review their author privacy settings as well as the site contents. Local content
+commits use a GitHub no-reply identity. No credentials belong in this repository.
+
 The site has no client-side collection of personal data; GitHub provides the
 hosting infrastructure and its own operational logging. No open-source licence
 has been granted for this repository.

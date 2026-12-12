@@ -71,7 +71,7 @@ class SiteChecks(unittest.TestCase):
         locations = [element.text for element in sitemap.findall(".//{*}loc")]
         self.assertEqual(locations, [url])
         self.assertIn("Sitemap: " + url + "sitemap.xml", (ROOT / "robots.txt").read_text())
-        self.assertEqual((ROOT / "CNAME").read_text(), "curiositystack.dev\n")
+        self.assertEqual((ROOT / "CNAME").read_text().splitlines(), ["curiositystack.dev"])
         self.assertEqual((ROOT / ".nojekyll").stat().st_size, 0)
 
     def test_local_links_resolve_without_origin_root_assumptions(self):
