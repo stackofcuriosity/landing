@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title description">
+<title id="title">Curiosity Stack — typographic mark studies</title>
+<desc id="description">The current geometric mark followed by five drawn letterform directions with shaped terminals, curves and stroke contrast.</desc>
+<style>
+  .paper { fill: #f5f6f1; }
+  .mark { color: #24664e; }
+  .wordmark, .heading { fill: #22312a; }
+  .label, .note { fill: #53645b; }
+  .rule { stroke: #cbd5cc; }
+  @media (prefers-color-scheme: dark) {
+    .paper { fill: #141d19; }
+    .mark { color: #a8d1b6; }
+    .wordmark, .heading { fill: #e8eee8; }
+    .label, .note { fill: #adbbb1; }
+    .rule { stroke: #3c5043; }
+  }
+</style>
+<rect class="paper" width="1440" height="920"/>
+<text class="heading" x="64" y="68" font-family="Georgia, serif" font-size="28">Curiosity Stack / Typographic forms</text>
+<text class="note" x="64" y="105" font-family="Arial, sans-serif" font-size="16">Shaped shoulders, stroke contrast and drawn terminals. The original green is retained.</text>
+<g transform="translate(64 170)">
+<text class="label" x="0" y="0" font-family="Arial, sans-serif" font-size="16">Current</text>
+<g transform="translate(0 36) scale(1.2)"><g class="mark" transform="translate(6 16)"><path d="M8 25V8h17M16 33V16h17M24 41V24h17" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="39" cy="8" r="3" fill="currentColor"/></g><text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text></g>
+</g><g transform="translate(752 170)">
+<text class="label" x="0" y="0" font-family="Arial, sans-serif" font-size="16">01 / Serif corners</text>
+<g transform="translate(0 36) scale(1.2)"><g class="mark" transform="translate(6 18)"><path d="M5.5 29.5V28.6C7.5 28.4 8 27.8 8 25.5V9.5C8 7.4 7.5 6.8 5.5 6.6V5.7H29.7L30.1 11H29.2C28.5 8.1 27.4 7.1 24 7.1H11.3V25.5C11.3 27.8 11.8 28.4 13.8 28.6V29.5Z" transform="translate(0 0)" fill="currentColor"/><path d="M5.5 29.5V28.6C7.5 28.4 8 27.8 8 25.5V9.5C8 7.4 7.5 6.8 5.5 6.6V5.7H29.7L30.1 11H29.2C28.5 8.1 27.4 7.1 24 7.1H11.3V25.5C11.3 27.8 11.8 28.4 13.8 28.6V29.5Z" transform="translate(8 8)" fill="currentColor"/><path d="M5.5 29.5V28.6C7.5 28.4 8 27.8 8 25.5V9.5C8 7.4 7.5 6.8 5.5 6.6V5.7H29.7L30.1 11H29.2C28.5 8.1 27.4 7.1 24 7.1H11.3V25.5C11.3 27.8 11.8 28.4 13.8 28.6V29.5Z" transform="translate(16 16)" fill="currentColor"/><circle cx="39" cy="6" r="2.35" fill="currentColor"/></g><text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text></g>
+</g><g transform="translate(64 410)">
+<text class="label" x="0" y="0" font-family="Arial, sans-serif" font-size="16">02 / Incised</text>
+<g transform="translate(0 36) scale(1.2)"><g class="mark" transform="translate(6 18)"><path d="M6.5 29L7.8 7.8L29 6.5L27.1 9.1L13.5 10.6C11.7 10.8 10.8 11.7 10.6 13.5L9.1 27.1Z" transform="translate(0 0)" fill="currentColor"/><path d="M6.5 29L7.8 7.8L29 6.5L27.1 9.1L13.5 10.6C11.7 10.8 10.8 11.7 10.6 13.5L9.1 27.1Z" transform="translate(8 8)" fill="currentColor"/><path d="M6.5 29L7.8 7.8L29 6.5L27.1 9.1L13.5 10.6C11.7 10.8 10.8 11.7 10.6 13.5L9.1 27.1Z" transform="translate(16 16)" fill="currentColor"/><path d="M39 3.4L41.6 6L39 8.6L36.4 6Z" fill="currentColor"/></g><text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text></g>
+</g><g transform="translate(752 410)">
+<text class="label" x="0" y="0" font-family="Arial, sans-serif" font-size="16">03 / Sculpted</text>
+<g transform="translate(0 36) scale(1.2)"><g class="mark" transform="translate(6 18)"><path d="M6.8 29C8 21.9 8.1 14.8 7.6 7.6C14.8 8.1 21.9 8 29 6.8L28.5 9.2C22.6 9.1 17.2 9.6 11.5 11.5C9.6 17.2 9.1 22.6 9.2 28.5Z" transform="translate(0 0)" fill="currentColor"/><path d="M6.8 29C8 21.9 8.1 14.8 7.6 7.6C14.8 8.1 21.9 8 29 6.8L28.5 9.2C22.6 9.1 17.2 9.6 11.5 11.5C9.6 17.2 9.1 22.6 9.2 28.5Z" transform="translate(8 8)" fill="currentColor"/><path d="M6.8 29C8 21.9 8.1 14.8 7.6 7.6C14.8 8.1 21.9 8 29 6.8L28.5 9.2C22.6 9.1 17.2 9.6 11.5 11.5C9.6 17.2 9.1 22.6 9.2 28.5Z" transform="translate(16 16)" fill="currentColor"/><circle cx="39" cy="6" r="2.35" fill="currentColor"/></g><text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text></g>
+</g><g transform="translate(64 650)">
+<text class="label" x="0" y="0" font-family="Arial, sans-serif" font-size="16">04 / Bracketed</text>
+<g transform="translate(0 36) scale(1.2)"><g class="mark" transform="translate(6 18)"><path d="M5.8 28.8L6 28C8 27.8 8.2 26.8 8.2 24.2V8.1L28.9 6.8L29.2 10.4L28.4 10.5C27.7 8.9 27.1 8.5 24.3 8.7L12.3 9.4C11 9.5 10.6 10.1 10.6 11.6V24.2C10.6 26.9 10.9 27.7 12.4 28L12.5 28.8Z" transform="translate(0 0)" fill="currentColor"/><path d="M5.8 28.8L6 28C8 27.8 8.2 26.8 8.2 24.2V8.1L28.9 6.8L29.2 10.4L28.4 10.5C27.7 8.9 27.1 8.5 24.3 8.7L12.3 9.4C11 9.5 10.6 10.1 10.6 11.6V24.2C10.6 26.9 10.9 27.7 12.4 28L12.5 28.8Z" transform="translate(8 8)" fill="currentColor"/><path d="M5.8 28.8L6 28C8 27.8 8.2 26.8 8.2 24.2V8.1L28.9 6.8L29.2 10.4L28.4 10.5C27.7 8.9 27.1 8.5 24.3 8.7L12.3 9.4C11 9.5 10.6 10.1 10.6 11.6V24.2C10.6 26.9 10.9 27.7 12.4 28L12.5 28.8Z" transform="translate(16 16)" fill="currentColor"/><circle cx="39" cy="6" r="2.35" fill="currentColor"/></g><text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text></g>
+</g><g transform="translate(752 650)">
+<text class="label" x="0" y="0" font-family="Arial, sans-serif" font-size="16">05 / Guillemets</text>
+<g transform="translate(0 36) scale(1.2)"><g class="mark" transform="translate(6 18)"><g transform="scale(0.86)"><path d="M22 5.5C18.3 10.3 13.5 14.7 7.3 18.6C13.5 22.6 18.3 27 22 31.8L24 30.6L14.4 18.6L24 6.7Z" transform="translate(0 0)" fill="currentColor"/><path d="M22 5.5C18.3 10.3 13.5 14.7 7.3 18.6C13.5 22.6 18.3 27 22 31.8L24 30.6L14.4 18.6L24 6.7Z" transform="translate(15 8)" fill="currentColor"/><path d="M22 5.5C18.3 10.3 13.5 14.7 7.3 18.6C13.5 22.6 18.3 27 22 31.8L24 30.6L14.4 18.6L24 6.7Z" transform="translate(30 16)" fill="currentColor"/></g><circle cx="39" cy="6" r="2.35" fill="currentColor"/></g><text class="wordmark" x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3">Curiosity Stack</text></g>
+</g><path class="rule" d="M64 368H1376"/><path class="rule" d="M64 608H1376"/></svg>

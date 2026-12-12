@@ -1,5 +1,10 @@
 # Curiosity Stack mark studies
 
+The latest [typographic studies](typographic/README.md) redraw the shapes with
+serif construction, curved shoulders and shaped terminals. Their comparison
+and detail sheets are in `typographic/`. The first line-weight studies below
+are retained for reference.
+
 Five alternatives to the original mark, retaining its green (`#24664e`), stepped
 construction, dot and Georgia wordmark. These are studies; the live website
 and the prepared organisation avatar continue to use the original mark until
