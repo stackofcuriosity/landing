@@ -28,6 +28,15 @@ previews. If the artwork changes, re-export that SVG to PNG using a browser or
 SVG-capable graphics application. Export is only an artwork-maintenance step;
 it is not a site build dependency.
 
+## Organisation avatar
+
+`assets/avatar.png` is a 512 × 512 version of the site's mark, with padding for
+GitHub's circular crop. `assets/avatar.svg` is its editable source. GitHub only
+provides the profile-picture upload in its signed-in web settings, not the
+public REST/GraphQL APIs. In [organisation profile settings](https://github.com/organizations/stackofcuriosity/settings/profile),
+choose **Upload new picture**, select `assets/avatar.png`, and confirm the crop.
+Do not substitute the full horizontal wordmark for a small profile image.
+
 ## Publication
 
 The authoritative repository is `stackofcuriosity/landing`. GitHub Pages uses
