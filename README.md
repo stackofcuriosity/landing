@@ -10,8 +10,11 @@ The Incised mark and serif wordmark are original assets for this site. The
 selected design uses sculpted corner forms and a circular dot; its editable
 sources are in `assets/logo.svg` and `assets/avatar.svg`.
 
-The current palette uses Cobalt blue (`#3155b7`, `#afc5ff` in dark
-appearance) with neutral off-white and charcoal surfaces.
+The logo uses the **Tidal** gradient (`#147c88` → `#3855b9`). The interface
+keeps Cobalt blue accents (`#3155b7`, `#afc5ff` in dark appearance), with
+neutral off-white and charcoal surfaces. Header marks use a lighter Tidal
+gradient in dark mode. Shareable SVG/PNG logo, favicon, social preview and
+profile artwork have fixed neutral off-white (`#fafafa`) backgrounds.
 [Logo colour studies](assets/logo-options/colour/README.md) provide six
 solid/gradient alternatives and 512 × 512 PNG exports. Earlier green
 studies remain available as historical artwork.
@@ -34,13 +37,17 @@ public URL. No JavaScript is required for any content or navigation.
 `assets/social-card.svg` is the source of the 1200 × 630 PNG used for social
 previews. If the artwork changes, re-export that SVG to PNG using a browser or
 SVG-capable graphics application. Export is only an artwork-maintenance step;
-it is not a site build dependency.
+it is not a site build dependency. Export `assets/favicon.svg` at 32 × 32
+for the PNG favicon and `assets/avatar.svg` at 180 × 180 for the touch icon;
+set the export size rather than cropping the 512 × 512 profile source.
 
 ## Organisation avatar
 
-`assets/avatar.png` is a 512 × 512 version of the site's mark, with padding for
-GitHub's circular crop. `assets/avatar.svg` is its editable source. GitHub only
-provides the profile-picture upload in its signed-in web settings, not the
+`assets/avatar.png` is the Tidal mark at 512 × 512, on `#fafafa`, with
+padding for GitHub's circular crop. Its colours and background stay fixed
+regardless of the viewer's system appearance. `assets/avatar.svg` is its
+editable source. GitHub only provides the profile-picture upload in its
+signed-in web settings, not the
 public REST/GraphQL APIs. In [organisation profile settings](https://github.com/organizations/stackofcuriosity/settings/profile),
 choose **Upload new picture**, select `assets/avatar.png`, and confirm the crop.
 Do not substitute the full horizontal wordmark for a small profile image.

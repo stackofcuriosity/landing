@@ -1,11 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-6.225 -7.6 64 64" role="img" aria-labelledby="title description">
-  <title id="title">Curiosity Stack — refined Incised mark</title>
-  <desc id="description">Cobalt blue Incised mark with a circular dot, centred on the light brand background with padding for a profile image.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.225 -7.6 64 64" role="img" aria-labelledby="title description" width="512" height="512">
+  <title id="title">Curiosity Stack — Tidal mark</title>
+  <desc id="description">A continuous teal-to-blue mark on neutral off-white, centred with padding for a circular profile crop.</desc>
+  <defs>
+    <linearGradient id="tidal-ink" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="45" y2="45">
+      <stop offset="0" stop-color="#147c88" />
+      <stop offset="1" stop-color="#3855b9" />
+    </linearGradient>
+    <mask id="tidal-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="52" height="52">
+      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="#ffffff" />
+      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="#ffffff" />
+      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="#ffffff" />
+      <circle cx="39" cy="6" r="2.3" fill="#ffffff" />
+    </mask>
+  </defs>
   <rect x="-6.225" y="-7.6" width="64" height="64" fill="#fafafa" />
-  <g fill="#3155b7" color="#3155b7">
-    <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="currentColor" />
-    <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="currentColor" />
-    <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="currentColor" />
-    <circle cx="39" cy="6" r="2.3" fill="currentColor" />
-  </g>
+  <rect width="52" height="52" fill="url(#tidal-ink)" mask="url(#tidal-shape)" />
 </svg>

@@ -4,6 +4,8 @@
   --ink: #252b35;
   --muted: #5d6471;
   --accent: #3155b7;
+  --tidal-start: #147c88;
+  --tidal-end: #3855b9;
   --rule: #d8dce3;
   --focus-fill: #e8eefb;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -18,6 +20,8 @@
     --ink: #e9edf4;
     --muted: #adb6c5;
     --accent: #afc5ff;
+    --tidal-start: #84d3d8;
+    --tidal-end: #b1bfff;
     --rule: #394352;
     --focus-fill: #24344f;
   }

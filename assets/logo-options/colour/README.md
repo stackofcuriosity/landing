@@ -1,8 +1,11 @@
 # Logo colour choices
 
 These retain the approved Incised outlines, circular dot, weight and serif
-wordmark. The site currently uses **01 Cobalt** as its accent. Choosing a logo
-colour does not require changing the site's link and control accent colour.
+wordmark. **05 Tidal** is the selected production logo; **01 Cobalt** stays
+the interface accent. The comparison sheets record the original colour
+selection. Current production artwork is in `../../logo.svg`,
+`../../avatar.svg` and `../../social-card.svg`, all with neutral off-white
+backgrounds; `../../avatar.png` is the 512 × 512 profile export.
 
 | Option | Light background | Dark background |
 | --- | --- | --- |

@@ -1,15 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
   <title id="title">Curiosity Stack</title>
-  <desc id="description">Curiosity Stack logo and hello@curiositystack.dev.</desc>
+  <desc id="description">Curiosity Stack Tidal logo and hello@curiositystack.dev on neutral off-white.</desc>
   <rect width="1200" height="630" fill="#fafafa" />
   <g transform="translate(50 128) scale(3.05)">
-    <g transform="translate(6 18)" color="#3155b7">
-      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="currentColor" />
-      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="currentColor" />
-      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="currentColor" />
-      <circle cx="39" cy="6" r="2.3" fill="currentColor" />
+    <g transform="translate(6 18)">
+      <rect width="52" height="52" fill="url(#tidal-ink)" mask="url(#tidal-shape)" />
     </g>
     <text x="72" y="55" font-family="Georgia, serif" font-size="44" letter-spacing="-1.3" fill="#252b35">Curiosity Stack</text>
   </g>
   <text x="88" y="510" font-family="Arial, sans-serif" font-size="28" fill="#3155b7">hello@curiositystack.dev</text>
+  <defs>
+    <linearGradient id="tidal-ink" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="45" y2="45">
+      <stop offset="0" stop-color="#147c88" />
+      <stop offset="1" stop-color="#3855b9" />
+    </linearGradient>
+    <mask id="tidal-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="52" height="52">
+      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="#ffffff" />
+      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="#ffffff" />
+      <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="#ffffff" />
+      <circle cx="39" cy="6" r="2.3" fill="#ffffff" />
+    </mask>
+  </defs>
 </svg>

@@ -9,10 +9,13 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#171a20" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="https://curiositystack.dev/assets/favicon-32.png?v=tidal" type="image/png" sizes="32x32">
+  <link rel="icon" href="https://curiositystack.dev/assets/favicon.svg?v=tidal" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="https://curiositystack.dev/assets/apple-touch-icon.png?v=tidal" sizes="180x180">
   <!-- Self-contained styles also work when GitHub serves this for a nested URL. -->
   <style>
-    :root { color-scheme: light dark; --paper: #fafafa; --ink: #252b35; --muted: #5d6471; --accent: #3155b7; --rule: #d8dce3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    @media (prefers-color-scheme: dark) { :root { --paper: #171a20; --ink: #e9edf4; --muted: #adb6c5; --accent: #afc5ff; --rule: #394352; } }
+    :root { color-scheme: light dark; --paper: #fafafa; --ink: #252b35; --muted: #5d6471; --accent: #3155b7; --tidal-start: #147c88; --tidal-end: #3855b9; --rule: #d8dce3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    @media (prefers-color-scheme: dark) { :root { --paper: #171a20; --ink: #e9edf4; --muted: #adb6c5; --accent: #afc5ff; --tidal-start: #84d3d8; --tidal-end: #b1bfff; --rule: #394352; } }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--paper); color: var(--ink); font-size: 1.0625rem; line-height: 1.7; }
     .page { width: min(100% - 3rem, 64rem); margin-inline: auto; }
@@ -33,7 +36,23 @@
   <div class="page">
     <header>
       <a class="wordmark" href="https://curiositystack.dev/" aria-label="Curiosity Stack home">
-        <svg class="mark" viewBox="0 0 52 52" width="32" height="32" aria-hidden="true"><g transform="translate(0.225 1.6)"><path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="currentColor" /><path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="currentColor" /><path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="currentColor" /><circle cx="39" cy="6" r="2.3" fill="currentColor" /></g></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="mark" viewBox="0 0 52 52" width="32" height="32" aria-hidden="true">
+          <defs>
+            <linearGradient id="header-tidal-ink" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="45" y2="45">
+              <stop offset="0" stop-color="#147c88" style="stop-color: var(--tidal-start, #147c88)" />
+              <stop offset="1" stop-color="#3855b9" style="stop-color: var(--tidal-end, #3855b9)" />
+            </linearGradient>
+            <mask id="header-tidal-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="52" height="52">
+              <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="#ffffff" />
+              <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="#ffffff" />
+              <path d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="#ffffff" />
+              <circle cx="39" cy="6" r="2.3" fill="#ffffff" />
+            </mask>
+          </defs>
+          <g transform="translate(0.225 1.6)">
+            <rect width="52" height="52" fill="url(#header-tidal-ink)" mask="url(#header-tidal-shape)" />
+          </g>
+        </svg>
         Curiosity Stack
       </a>
     </header>
