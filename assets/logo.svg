@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-labelledby="title description">
   <title id="title">Curiosity Stack</title>
-  <desc id="description">Three sculpted green corners and a circular dot beside the Curiosity Stack serif wordmark.</desc>
+  <desc id="description">Three sculpted blue corners and a circular dot beside the Curiosity Stack serif wordmark.</desc>
   <style>
-    .mark { color: #24664e; }
-    text { fill: #22312a; }
+    .mark { color: #3155b7; }
+    text { fill: #252b35; }
     @media (prefers-color-scheme: dark) {
-      .mark { color: #a8d1b6; }
-      text { fill: #e8eee8; }
+      .mark { color: #afc5ff; }
+      text { fill: #e9edf4; }
     }
   </style>
   <g class="mark" transform="translate(6 18)">

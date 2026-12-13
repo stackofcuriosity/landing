@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
   <style>
     rect { fill: #fafafa; }
-    g { color: #24664e; }
+    g { color: #3155b7; }
     @media (prefers-color-scheme: dark) {
-      rect { fill: #141d19; }
-      g { color: #a8d1b6; }
+      rect { fill: #171a20; }
+      g { color: #afc5ff; }
     }
   </style>
   <rect width="52" height="52" rx="10" />

@@ -10,6 +10,12 @@ The Incised mark and serif wordmark are original assets for this site. The
 selected design uses sculpted corner forms and a circular dot; its editable
 sources are in `assets/logo.svg` and `assets/avatar.svg`.
 
+The current palette uses Cobalt blue (`#3155b7`, `#afc5ff` in dark
+appearance) with neutral off-white and charcoal surfaces.
+[Logo colour studies](assets/logo-options/colour/README.md) provide six
+solid/gradient alternatives and 512 × 512 PNG exports. Earlier green
+studies remain available as historical artwork.
+
 ## Preview and check
 
 From this directory:

@@ -1,5 +1,8 @@
 # Curiosity Stack mark studies
 
+The latest [colour studies](colour/README.md) offer four solid inks and two
+gradients for the approved Incised form. The site currently uses Cobalt blue.
+
 The selected Incised direction has an [editorial refinement](incised/README.md)
 with a circular dot and sculpted contours. Its [preview](incised/preview-light.png)
 and [before/after comparison](incised/comparison-light.png) are available in

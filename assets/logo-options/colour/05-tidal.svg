@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.225 -7.6 64 64" width="512" height="512" role="img" aria-labelledby="title description">
+<title id="title">Curiosity Stack — Tidal mark</title>
+<desc id="description">A continuous teal-to-blue gradient across the whole mark.</desc>
+<style>
+.paper { fill: #fafafa; }
+.wordmark, .heading { fill: #252b35; }
+.label { fill: #5d6471; }
+.rule { stroke: #d8dce3; }
+.dark-value { display: none; }
+.colour-01-cobalt { color: #3155b7; }
+.colour-02-vermilion { color: #b84a36; }
+.colour-03-aubergine { color: #774775; }
+.colour-04-ochre { color: #986a13; }
+.stop-05-tidal-0 { stop-color: #147c88; }
+.stop-05-tidal-1 { stop-color: #3855b9; }
+.stop-06-iris-0 { stop-color: #3d58bf; }
+.stop-06-iris-1 { stop-color: #8d3e98; }
+.stop-06-iris-2 { stop-color: #bf5465; }
+@media (prefers-color-scheme: dark) {
+.paper { fill: #171a20; }
+.wordmark, .heading { fill: #e9edf4; }
+.label { fill: #adb6c5; }
+.rule { stroke: #394352; }
+.light-value { display: none; }
+.dark-value { display: inline; }
+.colour-01-cobalt { color: #afc5ff; }
+.colour-02-vermilion { color: #ffad99; }
+.colour-03-aubergine { color: #d7b0d9; }
+.colour-04-ochre { color: #e7c67d; }
+.stop-05-tidal-0 { stop-color: #84d3d8; }
+.stop-05-tidal-1 { stop-color: #b1bfff; }
+.stop-06-iris-0 { stop-color: #aabfff; }
+.stop-06-iris-1 { stop-color: #d3adf0; }
+.stop-06-iris-2 { stop-color: #ffb7c1; }
+}
+</style>
+<defs><linearGradient id="gradient-05-tidal" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="45" y2="45"><stop offset="0.00" class="stop-05-tidal-0"/><stop offset="1.00" class="stop-05-tidal-1"/></linearGradient><mask id="mask-05-tidal" maskUnits="userSpaceOnUse" x="0" y="0" width="52" height="52"><g color="#ffffff"><ns0:path xmlns:ns0="http://www.w3.org/2000/svg" d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(0 0)" fill="currentColor" />
+    <ns0:path xmlns:ns0="http://www.w3.org/2000/svg" d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(8 8)" fill="currentColor" />
+    <ns0:path xmlns:ns0="http://www.w3.org/2000/svg" d="M6.45 29.1C7.6 22.9 8.05 15.5 7.7 8.25Q7.67 7.67 8.25 7.7C15.5 8.05 22.9 7.6 29.1 6.45C28.8 7.55 28.1 8.55 27 9.3C22.9 9.05 17.9 9.5 13.9 10.45C11.7 10.95 10.95 11.7 10.45 13.9C9.5 17.9 9.05 22.9 9.3 27C8.55 28.1 7.55 28.8 6.45 29.1Z" transform="translate(16 16)" fill="currentColor" />
+    <ns0:circle xmlns:ns0="http://www.w3.org/2000/svg" cx="39" cy="6" r="2.3" fill="currentColor" />
+  </g></mask></defs>
+<rect class="paper" x="-6.225" y="-7.6" width="64" height="64"/><rect width="52" height="52" fill="url(#gradient-05-tidal)" mask="url(#mask-05-tidal)"/>
+</svg>

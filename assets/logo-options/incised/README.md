@@ -1,5 +1,10 @@
 # Incised — editorial refinement
 
+This folder preserves the original green refinement. The site now uses
+Cobalt blue; see the later [colour studies](../colour/README.md) for current
+colour alternatives and new 512 × 512 exports. The approved outlines are
+unchanged.
+
 A refinement of the selected [02 Incised study](../typographic/02-incised.svg).
 The rhombus becomes a circular dot. The chevrons retain their overall weight,
 spacing and cut silhouette, with gently bowed outer edges, fuller inner
